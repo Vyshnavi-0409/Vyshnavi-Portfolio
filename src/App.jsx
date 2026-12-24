@@ -8,7 +8,6 @@ function App() {
     "Python", "Java", "Git & GitHub"
   ];
 
-  // MY PROJECTS
   const projects = [
     {
       name: "Income & Expense Tracker",
@@ -17,7 +16,8 @@ function App() {
       tech: "Web Development",
       github:
         "https://github.com/kakumurimounika3-sketch/income-expense-tracker",
-      live: ""
+      live:
+        "https://income-expense-tracker-jril.onrender.com"
     },
     {
       name: "ShopEase - E-Commerce",
@@ -26,7 +26,8 @@ function App() {
       tech: "Web Development",
       github:
         "https://github.com/kakumurimounika3-sketch/ShopEase-Ecommerce-Store",
-      live: ""
+      live:
+        "https://shopease-ecommerce-store-5niz.onrender.com/"
     },
     {
       name: "Task Management System",
@@ -35,7 +36,8 @@ function App() {
       tech: "Node.js • Express.js • MongoDB",
       github:
         "https://github.com/Vyshnavi-0409/task-management-system",
-      live: ""
+      live:
+        "https://task-management-system-quuo.onrender.com"
     },
     {
       name: "Medicine Reminder Application",
@@ -44,7 +46,8 @@ function App() {
       tech: "React • Node.js • Express • MongoDB",
       github:
         "https://github.com/Vyshnavi-0409/Medicine-Reminder-Application",
-      live: ""
+      live:
+        "https://medicine-reminder-application-1-iol3.onrender.com"
     }
   ];
 
@@ -54,7 +57,6 @@ function App() {
       {/* NAVBAR */}
       <nav className="navbar">
         <h2>Vyshnavi<span>.</span></h2>
-
         <div className="nav-links">
           <a href="#home">Home</a>
           <a href="#about">About</a>
@@ -68,9 +70,7 @@ function App() {
       <section className="hero" id="home">
         <div className="hero-content">
           <p className="intro">HELLO, I'M</p>
-
           <h1>CH. <span>Vyshnavi</span></h1>
-
           <h2>Aspiring Software Developer</h2>
 
           <p className="hero-description">
@@ -82,7 +82,6 @@ function App() {
             <a href="#projects" className="btn primary">
               View My Work
             </a>
-
             <a
               href="https://www.linkedin.com/in/chapala-vyshnavi-57b08a3b2"
               target="_blank"
@@ -94,19 +93,12 @@ function App() {
           </div>
 
           <div className="social-links">
-            <a
-              href="https://github.com/Vyshnavi-0409"
-              target="_blank"
-              rel="noreferrer"
-            >
+            <a href="https://github.com/Vyshnavi-0409"
+              target="_blank" rel="noreferrer">
               GitHub ↗
             </a>
-
-            <a
-              href="https://www.linkedin.com/in/chapala-vyshnavi-57b08a3b2"
-              target="_blank"
-              rel="noreferrer"
-            >
+            <a href="https://www.linkedin.com/in/chapala-vyshnavi-57b08a3b2"
+              target="_blank" rel="noreferrer">
               LinkedIn ↗
             </a>
           </div>
@@ -166,20 +158,15 @@ function App() {
         <h2>Featured <span>Projects</span></h2>
 
         <div className="projects-grid">
-
           {projects.map((project, index) => (
             <div className="project-card" key={index}>
-
               <div className="project-icon">✦</div>
 
               <h3>{project.name}</h3>
-
               <p>{project.description}</p>
-
               <p className="tech">{project.tech}</p>
 
               <div className="buttons">
-
                 <a
                   href={project.github}
                   target="_blank"
@@ -189,26 +176,17 @@ function App() {
                   GitHub ↗
                 </a>
 
-                {project.live ? (
-                  <a
-                    href={project.live}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="btn primary"
-                  >
-                    Live Demo ↗
-                  </a>
-                ) : (
-                  <span className="btn primary">
-                    Demo Coming Soon
-                  </span>
-                )}
-
+                <a
+                  href={project.live}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="btn primary"
+                >
+                  Live Demo ↗
+                </a>
               </div>
-
             </div>
           ))}
-
         </div>
       </section>
 
@@ -223,20 +201,12 @@ function App() {
         </p>
 
         <div className="buttons">
-          <a
-            href="/resume.pdf"
-            target="_blank"
-            rel="noreferrer"
-            className="btn primary"
-          >
+          <a href="/resume.pdf" target="_blank"
+            rel="noreferrer" className="btn primary">
             View Resume ↗
           </a>
-
-          <a
-            href="/resume.pdf"
-            download="Vyshnavi-Resume.pdf"
-            className="btn secondary"
-          >
+          <a href="/resume.pdf" download="Vyshnavi-Resume.pdf"
+            className="btn secondary">
             Download Resume ↓
           </a>
         </div>
@@ -253,28 +223,18 @@ function App() {
         </p>
 
         <div className="buttons">
-          <a
-            href="mailto:vyshugovind@gmail.com"
-            className="btn primary"
-          >
+          <a href="mailto:vyshugovind@gmail.com"
+            className="btn primary">
             Email Me ↗
           </a>
-
-          <a
-            href="https://www.linkedin.com/in/chapala-vyshnavi-57b08a3b2"
-            target="_blank"
-            rel="noreferrer"
-            className="btn secondary"
-          >
+          <a href="https://www.linkedin.com/in/chapala-vyshnavi-57b08a3b2"
+            target="_blank" rel="noreferrer"
+            className="btn secondary">
             LinkedIn ↗
           </a>
-
-          <a
-            href="https://github.com/Vyshnavi-0409"
-            target="_blank"
-            rel="noreferrer"
-            className="btn secondary"
-          >
+          <a href="https://github.com/Vyshnavi-0409"
+            target="_blank" rel="noreferrer"
+            className="btn secondary">
             GitHub ↗
           </a>
         </div>
